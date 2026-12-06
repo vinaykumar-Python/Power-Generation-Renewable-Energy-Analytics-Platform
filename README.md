@@ -31,19 +31,20 @@ The renewable-generation reporting build is for **October 2026**. The packaged d
 
 Power BI exports currently include 36 state records, 5 regional records, 7 source-comparison records, and 124 plant records. These are row counts, not counts of unique companies or plants.
 
-## Workflow
+
+## Project Workflow
 
 ```mermaid
 flowchart LR
-    A[Government source files] --> B[Inventory and inspection]
-    B --> C[Python / Pandas extraction]
-    C --> D[Cleaning and validation]
-    D --> E[Processed CSV datasets]
-    E --> F[SQLite database]
-    F --> G[SQL analysis]
-    G --> H[Power BI export CSVs]
-    H --> I[Interactive Power BI report]
+    A[Government Data] --> B[Python ETL]
+    B --> C[Data Cleaning]
+    C --> D[Data Validation]
+    D --> E[SQLite Database]
+    E --> F[SQL Analysis]
+    F --> G[Power BI Datasets]
+    G --> H[Interactive Dashboards]
 ```
+
 
 
 ## Power BI Dashboard Preview
