@@ -1,0 +1,21 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+
+# Keep source data and project outputs
+# Do not ignore data/, powerbi/, or docs/

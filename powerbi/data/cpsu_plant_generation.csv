@@ -1,0 +1,125 @@
+﻿company_name,plant_name,state,installed_capacity_mw,renewable_source,generation_october_2026_mu,generation_october_2025_mu,generation_april_october_2026_mu,generation_april_october_2025_mu,report_month,source_file,source_sheet,source_excel_row,canonical_state
+NTPC,KHAVDA-1,Gujarat,1255.0,Solar,206.27,84.5,1332.57,250.77,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,43,Gujarat
+SJVN Green Energy Limited,"Bikaner UPCL,JKPCL,RUVI TL",Gujarat,1000.0,Solar,155.34,70.2,1223.97,282.89,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,124,Gujarat
+NTPC,Nokh Solar,Rajasthan,735.0,Solar,148.0,122.07,1185.52,620.52,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,18,Rajasthan
+NTPC,BHADLA-II,Rajasthan,500.0,Solar,99.49,0.0,740.85,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,49,Rajasthan
+NHPC,Solar Power Project,Rajasthan,300.0,Solar,66.45,27.72,452.59,81.26,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,92,Rajasthan
+NTPC,Nokhra,Rajasthan,300.0,Solar,62.18,34.79,434.34,331.19,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,30,Rajasthan
+NTPC,Fatehgrah,Rajasthan,296.0,Solar,60.96,48.66,448.19,400.51,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,29,Rajasthan
+NTPC,ARPOPL,Rajasthan,300.0,Solar,60.6,49.51,409.6,397.22,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,50,Rajasthan
+NTPC,Sambhu ki Burj 2,Rajasthan,300.0,Solar,60.27,41.31,413.59,354.01,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,31,Rajasthan
+NTPC,ARPTPL,Rajasthan,300.0,Solar,59.5,33.39,418.01,291.19,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,51,Rajasthan
+NTPC,Bhainsara,Rajasthan,320.0,Solar,58.84,59.78,455.53,416.15,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,36,Rajasthan
+NTPC,IRPL,Rajasthan,400.0,Solar,58.31,46.98,433.59,293.21,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,60,Rajasthan
+NTPC,KHAVDA-2,Gujarat,1200.0,Solar,54.11,0.0,500.67,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,44,Gujarat
+NTPC,Ramagundam,Telangana,286.0,Solar,49.14,15.09,269.73,110.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,11,Telangana
+NTPC,PSRPPL (P16),Gujarat,300.0,Solar,46.41,0.0,184.1,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,64,Gujarat
+NTPC,Sambhu ki Burj 1,Rajasthan,250.0,Solar,45.21,32.8,348.11,303.27,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,28,Rajasthan
+NTPC,ACSEPL,Rajasthan,250.0,Solar,44.3,38.56,325.88,308.35,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,53,Rajasthan
+NTPC,AKRPPL,Andhra Pradesh,250.0,Solar,44.08,0.0,294.0,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,63,Andhra Pradesh
+NTPC,Devikot,Rajasthan,240.0,Solar,43.58,34.94,310.59,292.08,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,27,Rajasthan
+NTPC,AASPL,Andhra Pradesh,250.0,Solar,43.22,30.45,312.2,285.34,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,52,Andhra Pradesh
+NTPC,Bilhaur,Uttar Pradesh,225.0,Solar,39.38,35.53,276.55,274.65,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,25,Uttar Pradesh
+NTPC,Shajapur II,Madhya Pradesh,220.0,Solar,36.79,25.72,229.26,134.81,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,37,Madhya Pradesh
+NTPC,ARPSPL_WIND-AYANA,Karnataka,300.0,Wind,36.49,44.0,570.11,616.78,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,72,Karnataka
+NTPC,Ettayapuram,Tamil Nadu,230.0,Solar,36.16,32.42,286.14,298.37,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,32,Tamil Nadu
+NTPC,Mandsaur,Madhya Pradesh,250.0,Solar,32.17,24.12,201.2,188.02,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,24,Madhya Pradesh
+NTPC,Bhadla,Rajasthan,260.0,Solar,30.47,29.82,227.42,229.42,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,23,Rajasthan
+NTPC,Chattargarh,Rajasthan,150.0,Solar,29.69,28.98,205.44,210.5,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,34,Rajasthan
+NTPC,Jetsar,Rajasthan,160.0,Solar,28.66,27.08,214.64,214.13,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,26,Rajasthan
+NTPC,Anantapuram,Andhra Pradesh,250.0,Solar,28.54,19.99,197.99,181.61,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,22,Andhra Pradesh
+NTPC,ASEPL1,Karnataka,150.0,Solar,27.8,17.88,180.06,163.65,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,54,Karnataka
+NTPC,ASEPL2,Karnataka,150.0,Solar,27.29,18.23,174.94,161.42,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,55,Karnataka
+NTPC,PERPPL (P11),Gujarat,150.0,Solar,24.02,0.0,96.94,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,65,Gujarat
+NTPC,KALASAR-I,Rajasthan,250.0,Solar,22.62,0.0,23.52,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,47,Rajasthan
+NTPC,ARPFPL,Gujarat,150.0,Solar,21.84,8.06,146.61,16.19,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,61,Gujarat
+SJVN Green Energy Limited,Raghnesdha Solar Power,Madhya Pradesh,100.0,Solar,21.04,16.8,134.4,135.7,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,122,Madhya Pradesh
+ONGC,Jaisalmer,Rajasthan,102.9,Wind,18.78,13.99,130.28,61.42,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,96,Rajasthan
+NTPC,Kalasar-II,Rajasthan,147.06,Solar,18.69,0.0,18.69,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,48,Rajasthan
+NTPC,Anta Solar,Rajasthan,90.0,Solar,17.65,15.17,123.21,112.6,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,17,Rajasthan
+NTPC,Shajapur I,Madhya Pradesh,105.0,Solar,17.34,14.84,112.27,119.22,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,38,Madhya Pradesh
+NTPC,SADLA,Gujarat,62.5,Solar,17.31,7.9,84.91,62.64,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,40,Gujarat
+SJVN Green Energy Limited,Omkareshewar Floating Solar,Rajasthan,90.0,Solar,16.7,14.5,110.07,133.4,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,123,Rajasthan
+NHDC,Omkareshewar Floating Solar,Madhya Pradesh,88.0,Solar,16.53,14.85,109.96,100.75,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,87,Madhya Pradesh
+NTPC,Kayamkulam,Keralam,92.0,Solar,15.63,14.51,108.12,111.97,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,12,Keralam
+NTPC,KHAVDA-3,Gujarat,300.0,Solar,15.45,0.0,259.42,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,45,Gujarat
+ONGC,Bhuj,Gujarat,51.0,Wind,13.78,9.83,75.52,49.82,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,95,Gujarat
+NTPC,LIMBDI,Gujarat,60.0,Solar,12.56,8.65,67.41,39.74,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,42,Gujarat
+NTPC,Gujarat Solar,Gujarat,60.0,Solar,12.53,9.66,70.62,72.43,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,35,Gujarat
+NTPC,Dayapar Wind-NREL,Gujarat,146.0,Wind,12.5,14.23,225.72,156.26,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,67,Gujarat
+NTPC,PRPTPL_WIND-AYANA,Gujarat,142.44,Wind,12.34,26.62,301.62,146.21,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,71,Gujarat
+SJVN Green Energy Limited,Assam Dhubri,Assam,70.0,Solar,11.68,0.0,64.92,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,125,Assam
+NTPC,TSPPL,Tamil Nadu,100.0,Solar,11.33,11.94,91.95,92.28,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,56,Tamil Nadu
+NTPC,Rupakheda,Gujarat,68.22,Solar,11.32,0.0,23.66,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,41,Gujarat
+NTPC,ARPFPL_WIND-AYANA,Gujarat,92.4,Wind,9.96,10.31,223.4,22.75,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,73,Gujarat
+NTPC,BRPPL,Rajasthan,50.0,Solar,9.89,9.58,70.04,67.36,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,57,Rajasthan
+SJVN Green Energy Limited,Parasan Solar Power,Uttar Pradesh,75.0,Solar,9.61,10.26,80.18,82.07,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,121,Uttar Pradesh
+SJVN Green Energy Limited,Gurhah,Uttar Pradesh,75.0,Solar,8.74,11.11,43.1,87.77,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,119,Uttar Pradesh
+NHPC,Solar Power Project,Tamil Nadu,50.0,Solar,8.65,6.61,59.55,70.96,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,91,Tamil Nadu
+THDC,Solar Kasaragod,Keralam,50.0,Solar,8.34,7.8,51.4,45.86,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,79,Keralam
+NTPC,Kawas,Gujarat,56.0,Solar,7.73,7.5,58.46,54.3,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,9,Gujarat
+NTPC,Vanki,Gujarat,72.05,Wind,7.31,0.0,49.54,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,69,Gujarat
+NTPC,ARPFPL_HYBD_S OLAR,Gujarat,37.5,Solar,6.97,0.0,41.6,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,62,Gujarat
+SJVN Green Energy Limited,Gujrai,Uttar Pradesh,50.0,Solar,6.53,6.72,53.47,55.86,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,120,Uttar Pradesh
+Oil India Ltd,Oil India Ltd,Rajasthan,67.6,Wind,6.01,4.0,75.77,56.33,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,135,Rajasthan
+NTPC,Rajgarh,Madhya Pradesh,50.0,Solar,5.92,4.79,39.0,36.29,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,21,Madhya Pradesh
+NTPC,MESANKA,Gujarat,30.0,Solar,5.83,5.02,33.12,34.49,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,39,Gujarat
+NTPC,Ayodhya,Uttar Pradesh,40.0,Solar,5.61,6.07,47.31,49.99,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,33,Uttar Pradesh
+NTPC,Auraiya,Uttar Pradesh,40.0,Solar,5.57,4.49,42.34,38.23,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,7,Uttar Pradesh
+Oil India Ltd,Oil India Ltd,Madhya Pradesh,63.2,Wind,5.19,6.14,71.06,72.05,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,137,Madhya Pradesh
+THDC,Devbhumi Dwarka Wind Power Project,Gujarat,63.0,Wind,5.01,13.6,102.47,92.52,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,78,Gujarat
+NTPC,Jamjodhpur Wind,Gujarat,50.0,Wind,4.41,0.0,7.11,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,70,Gujarat
+NTPC,Solapur,Maharashtra,23.0,Solar,4.2,1.55,26.73,10.06,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,15,Maharashtra
+NTPC,DAYAPAR-II_WIND,Gujarat,50.0,Wind,4.13,0.0,71.37,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,68,Gujarat
+NTPC,Khavda VI (GSEC),Gujarat,65.0,Solar,3.71,0.0,10.03,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,46,Gujarat
+Oil India Ltd,Oil India Ltd,Gujarat,43.3,Wind,3.47,6.35,59.15,52.32,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,136,Gujarat
+NTPC,Simhadri,Andhra Pradesh,25.0,Solar,3.45,3.03,26.96,22.37,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,14,Andhra Pradesh
+NEEPCO,NEEPCO,Assam,25.0,Small Hydro,3.45,12.52,124.52,110.14,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,141,Assam
+NTPC,TSPPL_CHIKODI,Karnataka,20.0,Solar,3.39,2.94,22.47,19.41,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,59,Karnataka
+NTPC,Gandhar,Gujarat,20.0,Solar,3.35,2.92,21.78,20.1,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,10,Gujarat
+NTPC,ASPPL,Karnataka,20.0,Solar,3.15,3.0,20.58,19.73,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,58,Karnataka
+NHPC,Wind Power Project,Rajasthan,50.0,Wind,3.01,3.09,39.27,20.74,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,90,Rajasthan
+DVC,DVC,West Bengal,24.1,Solar,2.73,2.87,22.31,16.58,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,144,West Bengal
+SJVN Limited,Sadla Wind Power,Gujarat,50.0,Wind,2.56,0.0,67.05,45.77,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,129,Gujarat
+NTPC,NSPCL Bhilai,Chhattisgarh,15.0,Solar,2.45,0.0,14.19,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,20,Chhattisgarh
+NTPC,Rojmal Wind-NGEL,Gujarat,50.0,Wind,2.26,5.92,62.01,66.23,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,66,Gujarat
+Oil India Ltd,Oil India Ltd,Rajasthan,14.0,Solar,1.88,1.87,13.63,13.64,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,134,Rajasthan
+THDC,Khurja STPP- Floating,Uttar Pradesh,11.0,Solar,1.56,0.0,5.41,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,82,Uttar Pradesh
+NTPC,Singrauli,Uttar Pradesh,15.0,Solar,1.51,1.3,11.08,10.78,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,4,Uttar Pradesh
+NHDC,Sanchi,Madhya Pradesh,8.0,Wind,1.32,1.12,8.1,7.67,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,86,Madhya Pradesh
+THDC,"Dhukwan SHEP Jhansi,UP",Uttar Pradesh,24.0,Small Hydro,1.21,6.52,23.81,50.84,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,83,Uttar Pradesh
+THDC,Patan Wind Power Project,Gujarat,50.0,Wind,1.17,4.02,41.59,35.82,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,77,Gujarat
+SJVN Limited,Khirvire Wind Power,Maharashtra,47.6,Wind,1.08,0.0,40.97,34.85,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,128,Maharashtra
+NTPC,Unchahar,Uttar Pradesh,10.0,Solar,0.95,0.9,6.88,7.57,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,5,Uttar Pradesh
+NTPC,Talcher Solar,Odisha,10.0,Solar,0.84,0.89,5.72,6.11,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,13,Odisha
+NEEPCO,NEEPCO,Tripura,5.0,Solar,0.59,0.55,3.34,3.43,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,140,Tripura
+ONGC,"Tati Paka, Rajahmundry",Andhra Pradesh,5.0,Solar,0.57,0.54,3.75,3.04,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,101,Andhra Pradesh
+ONGC,Hazira,Gujarat,5.0,Solar,0.54,0.52,4.1,3.39,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,110,Gujarat
+ONGC,Hazira,Gujarat,10.0,Solar,0.51,0.78,5.99,5.43,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,109,Gujarat
+NTPC,Dadri,Uttar Pradesh,5.0,Solar,0.5,0.43,3.56,3.35,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,6,Uttar Pradesh
+NTPC,Faridabad,Haryana,5.0,Solar,0.44,0.43,3.25,3.43,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,8,Haryana
+DVC,DVC,Jharkhand,4.0,Small Hydro,0.44,2.52,0.91,8.98,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,145,Jharkhand
+NTPC,Andaman,Andaman & Nicobar Island,5.0,Solar,0.39,0.47,2.74,2.93,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,16,Andaman and Nicobar Islands
+ONGC,"Vagara, Ankleshwar",Gujarat,5.0,Solar,0.36,0.47,4.48,2.95,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,103,Gujarat
+ONGC,Gujarat,Gujarat,5.01,Solar,0.27,0.33,2.17,1.66,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,104,Gujarat
+NTPC,Leh,Ladakh,1.7,Solar,0.17,0.0,1.32,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,19,Ladakh
+ONGC,"EOA Logistics Park, Kakinada",Andhra Pradesh,1.0,Solar,0.11,0.06,0.65,0.31,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,114,Andhra Pradesh
+ONGC,"Rajahmundry,Bas e Complex",Andhra Pradesh,1.06,Solar,0.1,0.07,0.57,0.38,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,100,Andhra Pradesh
+ONGC,Uttarakhand,Uttarakhand,1.24,Solar,0.09,0.08,0.76,0.48,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,107,Uttarakhand
+SJVN Limited,Wadhal Solar Power Project,Himachal Pradesh,1.0,Solar,0.09,0.0,0.71,0.52,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,131,Himachal Pradesh
+ONGC,Cauvery,Tamil Nadu,0.56,Solar,0.05,0.05,0.34,0.26,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,102,Tamil Nadu
+THDC,Rishikesh office Premises (Old),Uttarakhand,0.5,Solar,0.04,0.04,0.26,0.27,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,81,Uttarakhand
+ONGC,Assam,Assam,1.66,Solar,0.04,0.08,0.23,0.48,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,97,Assam
+ONGC,Goa,Goa,1.0,Solar,0.03,0.04,0.17,0.3,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,108,Goa
+ONGC,"DDU, Bhawan, Delhi",Delhi,0.37,Solar,0.03,0.03,0.25,0.1,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,112,Delhi
+THDC,Rishikesh office Premises (New),Uttarakhand,0.5,Solar,0.02,0.03,0.21,0.25,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,80,Uttarakhand
+ONGC,Tripura,Tripura,0.25,Solar,0.02,0.01,0.11,0.06,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,99,Tripura
+ONGC,Jodhpur,Rajasthan,0.16,Solar,0.02,0.02,0.12,0.09,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,105,Rajasthan
+ONGC,Jaisalmer,Rajasthan,0.16,Solar,0.02,0.01,0.09,0.06,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,106,Rajasthan
+ONGC,Mumbai ( Uran & NBP Green Heights),Maharashtra,0.26,Solar,0.01,0.01,0.12,0.06,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,111,Maharashtra
+ONGC,Cambay,Gujarat,2.0,Solar,0.01,0.25,2.0,1.56,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,115,Gujarat
+ONGC,CBM Bokaro,Jharkhand,0.1,Solar,0.01,0.0,0.11,0.0,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,116,Jharkhand
+NTPC,Singrauli Small Hydro-NTPC,Uttar Pradesh,8.0,Small Hydro,0.0,0.0,17.04,13.01,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,74,Uttar Pradesh
+ONGC,Assam,Assam,1.09,Solar,0.0,0.12,0.06,0.57,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,98,Assam
+ONGC,ONGC Colony Noida,Uttar Pradesh,0.06,Solar,0.0,0.0,0.03,0.02,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,113,Uttar Pradesh
+SJVN Limited,Charanka Solar Power,Gujarat,5.6,Solar,0.0,0.0,2.0,3.38,2026-10,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 5,130,Gujarat

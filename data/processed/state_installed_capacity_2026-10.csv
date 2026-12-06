@@ -1,0 +1,37 @@
+state,region,report_date,source_file,coal_capacity,lignite_capacity,gas_capacity,diesel_capacity,thermal_total,hydro_capacity,res_capacity,nuclear_capacity,grand_total,calculated_total,total_difference
+Andaman & Nicobar Islands,Eastern,2026-10-31,capacity2-Eastern-2026-10.xlsx,0.0,0.0,0.0,92.71,92.71,0.0,38.39,0.0,131.1,131.1,0.0
+Bihar,Eastern,2026-10-31,capacity2-Eastern-2026-10.xlsx,10830.0,0.0,0.0,0.0,10830.0,0.0,830.72,0.0,11660.72,11660.72,0.0
+Jharkhand,Eastern,2026-10-31,capacity2-Eastern-2026-10.xlsx,7830.0,0.0,0.0,0.0,7830.0,210.0,471.59,0.0,8511.59,8511.59,0.0
+Odisha,Eastern,2026-10-31,capacity2-Eastern-2026-10.xlsx,9950.0,0.0,0.0,0.0,9950.0,2154.55,1566.1,0.0,13670.65,13670.65,0.0
+Sikkim,Eastern,2026-10-31,capacity2-Eastern-2026-10.xlsx,0.0,0.0,0.0,0.0,0.0,2282.0,62.67,0.0,2344.67,2344.67,0.0
+West Bengal,Eastern,2026-10-31,capacity2-Eastern-2026-10.xlsx,13895.0,0.0,0.0,0.0,13895.0,1341.2,813.86,0.0,16050.06,16050.060000000001,-1.8189894035458565e-12
+Arunachal Pradesh,North Eastern,2026-10-31,capacity2-North-Eastern-2026-10.xlsx,0.0,0.0,0.0,0.0,0.0,2365.0,157.73,0.0,2522.73,2522.73,0.0
+Assam,North Eastern,2026-10-31,capacity2-North-Eastern-2026-10.xlsx,750.0,0.0,582.36,0.0,1332.36,346.0,934.88,0.0,2613.23,2613.24,-0.009999999999763531
+Manipur,North Eastern,2026-10-31,capacity2-North-Eastern-2026-10.xlsx,0.0,0.0,0.0,36.0,36.0,105.0,23.9,0.0,164.9,164.9,0.0
+Meghalaya,North Eastern,2026-10-31,capacity2-North-Eastern-2026-10.xlsx,0.0,0.0,0.0,0.0,0.0,322.0,73.11,0.0,395.11,395.11,0.0
+Mizoram,North Eastern,2026-10-31,capacity2-North-Eastern-2026-10.xlsx,0.0,0.0,0.0,0.0,0.0,60.0,81.34,0.0,141.34,141.34,0.0
+Nagaland,North Eastern,2026-10-31,capacity2-North-Eastern-2026-10.xlsx,0.0,0.0,0.0,0.0,0.0,75.0,39.84,0.0,114.84,114.84,0.0
+Tripura,North Eastern,2026-10-31,capacity2-North-Eastern-2026-10.xlsx,0.0,0.0,1067.6,0.0,1067.6,0.0,66.84,0.0,1134.44,1134.4399999999998,2.2737367544323206e-13
+Chandigarh,Northern,2026-10-31,capacity2-Northern-2026-10.xlsx,0.0,0.0,0.0,0.0,0.0,0.0,80.24,0.0,80.24,80.24,0.0
+Delhi,Northern,2026-10-31,capacity2-Northern-2026-10.xlsx,0.0,0.0,2010.4,0.0,2010.4,0.0,557.8,0.0,2568.2,2568.2,0.0
+Haryana,Northern,2026-10-31,capacity2-Northern-2026-10.xlsx,5330.0,0.0,431.59,0.0,5761.59,0.0,3355.8,0.0,9117.39,9117.39,0.0
+Himachal Pradesh,Northern,2026-10-31,capacity2-Northern-2026-10.xlsx,0.0,0.0,0.0,0.0,0.0,11571.01,1413.75,0.0,12984.76,12984.76,0.0
+Jammu and Kashmir,Northern,2026-10-31,capacity2-Northern-2026-10.xlsx,0.0,0.0,0.0,0.0,0.0,3360.0,478.77,0.0,3838.77,3838.77,0.0
+Ladakh,Northern,2026-10-31,capacity2-Northern-2026-10.xlsx,0.0,0.0,0.0,0.0,0.0,89.0,65.4,0.0,154.4,154.4,0.0
+Punjab,Northern,2026-10-31,capacity2-Northern-2026-10.xlsx,5680.0,0.0,0.0,0.0,5680.0,1096.3,2466.92,0.0,9243.22,9243.220000000001,-1.8189894035458565e-12
+Rajasthan,Northern,2026-10-31,capacity2-Northern-2026-10.xlsx,9244.0,1330.0,1019.83,0.0,11593.83,412.5,51721.3,1780.0,65507.64,65507.630000000005,0.00999999999476131
+Uttar Pradesh,Northern,2026-10-31,capacity2-Northern-2026-10.xlsx,30255.0,0.0,1493.14,0.0,31748.14,501.6,9377.98,440.0,42067.72,42067.72,0.0
+Uttarakhand,Northern,2026-10-31,capacity2-Northern-2026-10.xlsx,0.0,0.0,664.0,0.0,664.0,5035.35,1400.68,0.0,7100.03,7100.030000000001,-9.094947017729282e-13
+Andhra Pradesh,Southern,2026-10-31,capacity2-Southern-2026-10.xlsx,13890.0,0.0,1504.0,36.8,15430.8,3290.0,14388.66,0.0,33109.46,33109.46,0.0
+Karnataka,Southern,2026-10-31,capacity2-Southern-2026-10.xlsx,9480.0,0.0,370.05,0.0,9850.05,3689.2,24894.51,880.0,39313.76,39313.759999999995,7.275957614183426e-12
+Kerala,Southern,2026-10-31,capacity2-Southern-2026-10.xlsx,0.0,0.0,359.58,96.0,455.58,2008.15,3103.62,0.0,5567.35,5567.35,0.0
+Lakshadweep,Southern,2026-10-31,capacity2-Southern-2026-10.xlsx,0.0,0.0,0.0,26.83,26.83,0.0,9.6,0.0,36.43,36.43,0.0
+Puducherry,Southern,2026-10-31,capacity2-Southern-2026-10.xlsx,0.0,0.0,32.5,0.0,32.5,0.0,94.73,0.0,127.23,127.23,0.0
+Tamil Nadu,Southern,2026-10-31,capacity2-Southern-2026-10.xlsx,12202.5,3640.0,724.58,0.0,16567.08,2203.2,28247.12,2440.0,49457.4,49457.4,0.0
+Telangana,Southern,2026-10-31,capacity2-Southern-2026-10.xlsx,12580.0,0.0,0.0,0.0,12580.0,2405.6,5652.25,0.0,20637.85,20637.85,0.0
+Chhatisgarh,Western,2026-10-31,capacity2-Western-2026-10.xlsx,24093.0,0.0,0.0,0.0,24093.0,120.0,2719.03,0.0,26932.03,26932.03,0.0
+Dadra and Nagar Haveli and Daman and Diu,Western,2026-10-31,capacity2-Western-2026-10.xlsx,0.0,0.0,0.0,0.0,0.0,0.0,147.77,0.0,147.77,147.77,0.0
+Goa,Western,2026-10-31,capacity2-Western-2026-10.xlsx,0.0,0.0,0.0,0.0,0.0,0.0,106.8,0.0,106.8,106.8,0.0
+Gujarat,Western,2026-10-31,capacity2-Western-2026-10.xlsx,14692.0,1400.0,6065.31,0.0,22157.31,1990.0,54298.51,1840.0,80285.82,80285.82,0.0
+Madhya Pradesh,Western,2026-10-31,capacity2-Western-2026-10.xlsx,21170.0,0.0,0.0,0.0,21170.0,2235.0,10789.53,0.0,34194.53,34194.53,0.0
+Maharashtra,Western,2026-10-31,capacity2-Western-2026-10.xlsx,23196.01,0.0,2819.08,0.0,26015.09,3047.0,30617.04,1400.0,61079.13,61079.130000000005,-7.275957614183426e-12

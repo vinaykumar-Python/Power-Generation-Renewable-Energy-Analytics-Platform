@@ -1,0 +1,89 @@
+entity_name,entity_type,source_label,source_marker,period,period_type,period_start,period_end,energy_requirement_mu,energy_supplied_mu,energy_not_supplied_mu,shortage_pct,source_file,source_sheet,source_excel_row
+Chandigarh,reporting_entity,चंडीगढ़/  Chandigarh,none,October 2026,monthly,2026-10-01,2026-10-31,140,140,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,7
+Chandigarh,reporting_entity,चंडीगढ़/  Chandigarh,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,1337,1337,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,7
+Delhi,reporting_entity,दिल्िी  /  Delhi,none,October 2026,monthly,2026-10-01,2026-10-31,3230,3229,1,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,8
+Delhi,reporting_entity,दिल्िी  /  Delhi,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,27978,27973,5,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,8
+Haryana,reporting_entity,हररयाणा  /  Haryana,none,October 2026,monthly,2026-10-01,2026-10-31,6167,6167,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,9
+Haryana,reporting_entity,हररयाणा  /  Haryana,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,51893,51661,231,0.4,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,9
+Himachal Pradesh,reporting_entity,दहिाचि  प्रिेश  /  Himachal  Pradesh,none,October 2026,monthly,2026-10-01,2026-10-31,1137,1117,20,1.8,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,10
+Himachal Pradesh,reporting_entity,दहिाचि  प्रिेश  /  Himachal  Pradesh,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,7653,7612,41,0.5,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,10
+UT of J&K and Ladakh,reporting_entity,"यू.टी  ऑफ़  र्म्िू  कश्िीर  और  िद्िाख  /
+UT  of  J&K  and  Ladakh",none,October 2026,monthly,2026-10-01,2026-10-31,1510,1492,18,1.2,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,11
+UT of J&K and Ladakh,reporting_entity,"यू.टी  ऑफ़  र्म्िू  कश्िीर  और  िद्िाख  /
+UT  of  J&K  and  Ladakh",none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,10943,10868,74,0.7,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,11
+Punjab,reporting_entity,पंर्ाब  /  Punjab,none,October 2026,monthly,2026-10-01,2026-10-31,6404,6373,31,0.5,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,12
+Punjab,reporting_entity,पंर्ाब  /  Punjab,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,58234,57872,362,0.6,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,12
+Rajasthan,reporting_entity,रार्स्थान  /  Rajasthan,none,October 2026,monthly,2026-10-01,2026-10-31,10107,10107,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,13
+Rajasthan,reporting_entity,रार्स्थान  /  Rajasthan,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,68866,68866,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,13
+Uttar Pradesh,reporting_entity,उत्तर  प्रिेश  /  Uttar  Pradesh,none,October 2026,monthly,2026-10-01,2026-10-31,13324,13324,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,14
+Uttar Pradesh,reporting_entity,उत्तर  प्रिेश  /  Uttar  Pradesh,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,114466,114457,10,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,14
+Uttarakhand,reporting_entity,उत्तराखंड  /  Uttarakhand,none,October 2026,monthly,2026-10-01,2026-10-31,1306,1294,12,0.9,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,15
+Uttarakhand,reporting_entity,उत्तराखंड  /  Uttarakhand,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,10538,10449,89,0.8,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,15
+Northern Region,regional_total,उत्तरी  क्षेत्र  /  Northern  Region  (##),##,October 2026,monthly,2026-10-01,2026-10-31,43539,43458,81,0.2,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,16
+Northern Region,regional_total,उत्तरी  क्षेत्र  /  Northern  Region  (##),##,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,353188,352375,813,0.2,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,16
+Chhattisgarh,reporting_entity,छत्तीसगढ़  /  Chhattisgarh,none,October 2026,monthly,2026-10-01,2026-10-31,4233,4145,88,2.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,17
+Chhattisgarh,reporting_entity,छत्तीसगढ़  /  Chhattisgarh,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,27924,27741,183,0.7,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,17
+Gujarat,reporting_entity,गुर्रात  /  Gujarat,none,October 2026,monthly,2026-10-01,2026-10-31,16475,16422,53,0.3,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,18
+Gujarat,reporting_entity,गुर्रात  /  Gujarat,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,105937,105817,120,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,18
+Madhya Pradesh,reporting_entity,िध्य  प्रिेश  /  Madhya  Pradesh,none,October 2026,monthly,2026-10-01,2026-10-31,10153,10153,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,19
+Madhya Pradesh,reporting_entity,िध्य  प्रिेश  /  Madhya  Pradesh,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,61621,61584,37,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,19
+Maharashtra,reporting_entity,िहाराष्ट्र  /  Maharashtra,none,October 2026,monthly,2026-10-01,2026-10-31,20272,20245,27,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,20
+Maharashtra,reporting_entity,िहाराष्ट्र  /  Maharashtra,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,129385,129123,262,0.2,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,20
+Dadra & Nagar Haveli and Daman & Diu,reporting_entity,"िािरा  और  नगर  हिेिी  और  ििन  और  िीि  /
+Dadra  &  Nagar  Haveli  and  Daman  &  Diu",none,October 2026,monthly,2026-10-01,2026-10-31,968,968,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,21
+Dadra & Nagar Haveli and Daman & Diu,reporting_entity,"िािरा  और  नगर  हिेिी  और  ििन  और  िीि  /
+Dadra  &  Nagar  Haveli  and  Daman  &  Diu",none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,6475,6475,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,21
+Goa,reporting_entity,गोिा  /  Goa,none,October 2026,monthly,2026-10-01,2026-10-31,517,517,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,22
+Goa,reporting_entity,गोिा  /  Goa,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,3499,3497,2,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,22
+Western Region,regional_total,पस्चिमी  क्षेत्र  /  Western  Region  (##),##,October 2026,monthly,2026-10-01,2026-10-31,54036,53868,168,0.3,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,23
+Western Region,regional_total,पस्चिमी  क्षेत्र  /  Western  Region  (##),##,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,344291,343686,604,0.2,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,23
+Andhra Pradesh,reporting_entity,आन्ध्र  प्रिेश  /  Andhra  Pradesh,none,October 2026,monthly,2026-10-01,2026-10-31,7897,7889,8,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,24
+Andhra Pradesh,reporting_entity,आन्ध्र  प्रिेश  /  Andhra  Pradesh,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,56287,56244,43,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,24
+Telangana,reporting_entity,तेिंगाना  /  Telangana,none,October 2026,monthly,2026-10-01,2026-10-31,9708,9675,33,0.3,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,25
+Telangana,reporting_entity,तेिंगाना  /  Telangana,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,58693,58645,47,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,25
+Karnataka,reporting_entity,कनााटक  /  Karnataka,none,October 2026,monthly,2026-10-01,2026-10-31,9459,9448,11,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,26
+Karnataka,reporting_entity,कनााटक  /  Karnataka,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,64531,64455,76,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,26
+Keralam,reporting_entity,केरिि  /  Keralam,none,October 2026,monthly,2026-10-01,2026-10-31,2888,2884,4,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,27
+Keralam,reporting_entity,केरिि  /  Keralam,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,20017,19927,90,0.4,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,27
+Tamil Nadu,reporting_entity,तमिि  नाडू  /  Tamil  Nadu,none,October 2026,monthly,2026-10-01,2026-10-31,11534,11521,13,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,28
+Tamil Nadu,reporting_entity,तमिि  नाडू  /  Tamil  Nadu,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,87706,87674,32,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,28
+Puducherry,reporting_entity,पुडुचेरी  /  Puducherry,none,October 2026,monthly,2026-10-01,2026-10-31,311,310,1,0.3,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,29
+Puducherry,reporting_entity,पुडुचेरी  /  Puducherry,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,2310,2308,2,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,29
+Lakshadweep,standalone_system,िक्ष-द्िीप  /  Lakshadweep    (#),#,October 2026,monthly,2026-10-01,2026-10-31,6,6,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,30
+Lakshadweep,standalone_system,िक्ष-द्िीप  /  Lakshadweep    (#),#,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,44,44,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,30
+Southern Region,regional_total,दक्षक्षणी  क्षेत्र  /  Southern  Region  (##),##,October 2026,monthly,2026-10-01,2026-10-31,41801,41732,69,0.2,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,31
+Southern Region,regional_total,दक्षक्षणी  क्षेत्र  /  Southern  Region  (##),##,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,289572,289282,291,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,31
+Bihar,reporting_entity,बबहार  /  Bihar,none,October 2026,monthly,2026-10-01,2026-10-31,4507,4496,11,0.2,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,32
+Bihar,reporting_entity,बबहार  /  Bihar,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,35117,35100,18,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,32
+DVC,reporting_entity,िािोिर  घाटी  ननगि  /  DVC,none,October 2026,monthly,2026-10-01,2026-10-31,2082,2079,3,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,33
+DVC,reporting_entity,िािोिर  घाटी  ननगि  /  DVC,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,14873,14868,5,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,33
+Jharkhand,reporting_entity,झारखण्ड  /  Jharkhand,none,October 2026,monthly,2026-10-01,2026-10-31,1442,1441,1,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,34
+Jharkhand,reporting_entity,झारखण्ड  /  Jharkhand,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,10449,10446,3,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,34
+Odisha,reporting_entity,ओडडशा/  Odisha,none,October 2026,monthly,2026-10-01,2026-10-31,4280,4276,4,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,35
+Odisha,reporting_entity,ओडडशा/  Odisha,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,29594,29585,9,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,35
+West Bengal,reporting_entity,पश्श्चि  बंगाि  /  West  Bengal,none,October 2026,monthly,2026-10-01,2026-10-31,6868,6859,9,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,36
+West Bengal,reporting_entity,पश्श्चि  बंगाि  /  West  Bengal,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,50059,49979,80,0.2,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,36
+Sikkim,reporting_entity,मसश्ककि  /  Sikkim,none,October 2026,monthly,2026-10-01,2026-10-31,31,31,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,37
+Sikkim,reporting_entity,मसश्ककि  /  Sikkim,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,275,275,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,37
+Andaman- Nicobar,standalone_system,अंडिान-ननकोबार/  Andaman-  Nicobar  (#),#,October 2026,monthly,2026-10-01,2026-10-31,39,39,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,38
+Andaman- Nicobar,standalone_system,अंडिान-ननकोबार/  Andaman-  Nicobar  (#),#,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,269,266,3,1.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,38
+Eastern Region,regional_total,पूिी  क्षेत्र/  Eastern  Region  (##),##,October 2026,monthly,2026-10-01,2026-10-31,19219,19190,29,0.2,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,39
+Eastern Region,regional_total,पूिी  क्षेत्र/  Eastern  Region  (##),##,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,140416,140301,115,0.1,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,39
+Arunachal Pradesh,reporting_entity,अरुणाचि  प्रिेश  /  Arunachal  Pradesh,none,October 2026,monthly,2026-10-01,2026-10-31,98,98,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,40
+Arunachal Pradesh,reporting_entity,अरुणाचि  प्रिेश  /  Arunachal  Pradesh,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,725,725,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,40
+Assam,reporting_entity,असि  /  Assam,none,October 2026,monthly,2026-10-01,2026-10-31,1200,1196,4,0.3,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,41
+Assam,reporting_entity,असि  /  Assam,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,9239,9224,15,0.2,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,41
+Manipur,reporting_entity,िणणपुर  /  Manipur,none,October 2026,monthly,2026-10-01,2026-10-31,111,109,2,1.8,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,42
+Manipur,reporting_entity,िणणपुर  /  Manipur,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,753,745,8,1.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,42
+Meghalaya,reporting_entity,िेघािय  /  Meghalaya,none,October 2026,monthly,2026-10-01,2026-10-31,167,167,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,43
+Meghalaya,reporting_entity,िेघािय  /  Meghalaya,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,1252,1252,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,43
+Mizoram,reporting_entity,मिज़ोरि  /  Mizoram,none,October 2026,monthly,2026-10-01,2026-10-31,70,70,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,44
+Mizoram,reporting_entity,मिज़ोरि  /  Mizoram,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,456,456,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,44
+Nagaland,reporting_entity,नागािैंड  /  Nagaland,none,October 2026,monthly,2026-10-01,2026-10-31,95,95,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,45
+Nagaland,reporting_entity,नागािैंड  /  Nagaland,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,666,666,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,45
+Tripura,reporting_entity,बिपुरा  /  Tripura  (*),*,October 2026,monthly,2026-10-01,2026-10-31,196,196,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,46
+Tripura,reporting_entity,बिपुरा  /  Tripura  (*),*,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,1258,1258,0,0.0,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,46
+North-Eastern Region,regional_total,उत्तर-पूिी  क्षेत्र    /  North-Eastern  Region  (##),##,October 2026,monthly,2026-10-01,2026-10-31,1937,1931,6,0.3,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,47
+North-Eastern Region,regional_total,उत्तर-पूिी  क्षेत्र    /  North-Eastern  Region  (##),##,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,14354,14330,24,0.2,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,47
+All India,national_total,सम्पूणि  भारत    /  All  India,none,October 2026,monthly,2026-10-01,2026-10-31,160532,160179,353,0.2,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,48
+All India,national_total,सम्पूणि  भारत    /  All  India,none,April 2026 to October 2026,cumulative,2026-04-01,2026-10-31,1141821,1139974,1847,0.2,Power_Supply_Position_-_Energy_13018.xlsx,Table 2,48

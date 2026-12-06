@@ -1,0 +1,37 @@
+﻿region,state,source_label,source_marker,is_provisional,has_special_reporting_note,report_month,generation_october_2026_mu,generation_october_2025_mu,generation_april_october_2026_mu,generation_april_october_2025_mu,current_period_start,current_period_end,previous_period_start,previous_period_end,source_file,source_sheet,source_excel_row
+Northern,Chandigarh,चंडीगढ़/  Chandigarh,,False,False,2026-10,0.29,0.83,4.48,4.84,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,4
+Northern,Delhi,सदल्ली /  Delhi #,#,False,True,2026-10,85.54,56.69,539.32,421.57,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,5
+Northern,Haryana,हररयाणा /  Haryana,,False,False,2026-10,299.15,175.86,1783.65,1249.91,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,6
+Northern,Himachal Pradesh,सहमाचल प्रदेश /  Himachal Pradesh,,False,False,2026-10,2838.58,3720.07,34453.17,37254.16,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,7
+Northern,Jammu & Kashmir,जम्मू कश्मीर /  Jammu & Kashmir,,False,False,2026-10,887.42,1222.23,12442.92,13236.72,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,8
+Northern,Ladakh,लद्दाख़ /  Ladakh,,False,False,2026-10,37.44,43.32,332.23,362.04,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,9
+Northern,Punjab,पंजाब /  Punjab,,False,False,2026-10,523.04,544.41,4526.46,4432.47,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,10
+Northern,Rajasthan,राजस्थान /  Rajasthan,,False,False,2026-10,7958.31,5206.05,53786.08,41076.63,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,11
+Northern,Uttar Pradesh,उत्तर प्रदेश /  Uttar Pradesh,,False,False,2026-10,679.87,688.36,4839.32,4781.77,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,12
+Northern,Uttarakhand,उत्तराखंड /  Uttarakhand,,False,False,2026-10,1629.66,1475.36,12310.93,12543.29,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,13
+Western,Chhattisgarh,छत्तीिगढ़ /  Chhattisgarh,,False,False,2026-10,372.49,366.85,2596.0,2227.06,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,16
+Western,Gujarat,गुजरात /  Gujarat,,False,False,2026-10,7209.72,4984.62,58781.51,41176.64,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,17
+Western,Madhya Pradesh,मध्य प्रदेश /  Madhya Pradesh,,False,False,2026-10,2200.66,1887.04,14347.21,13951.79,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,18
+Western,Maharashtra,महाराष्ट्र /  Maharashtra,,False,False,2026-10,3035.0,1907.33,20789.26,16172.02,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,19
+Western,Dadra and Nagar Haveli and Daman and Diu,दादर व नगर हवेली और दमन और सदउ /  Dadra and Nagar Haveli and Daman and Diu*,*,True,False,2026-10,2.74,2.74,19.18,19.12,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,20
+Western,Goa,गोवा /  Goa,,False,False,2026-10,5.42,5.44,33.92,38.06,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,21
+Southern,Andhra Pradesh,आन्ध्र प्रदेश /  Andhra Pradesh,,False,False,2026-10,2540.22,1884.84,18608.24,15843.14,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,24
+Southern,Telangana,तेलंगाना /  Telangana,,False,False,2026-10,958.69,2018.29,6513.1,9700.94,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,25
+Southern,Karnataka,कनाार्क /  Karnataka,,False,False,2026-10,4069.86,4138.8,36175.68,35587.64,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,26
+Southern,Keralam,केरलम /  Keralam,,False,False,2026-10,834.26,1178.3,6243.81,8554.3,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,27
+Southern,Tamil Nadu,तसमल नाडू /  Tamil Nadu,,False,False,2026-10,2857.48,3374.37,35607.65,35456.38,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,28
+Southern,Lakshadweep,लक्षद्वीप /Lakshadweep *,*,True,False,2026-10,0.01,0.01,0.05,0.05,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,29
+Southern,Puducherry,पुडुचेरी /  Puducherry*,*,True,False,2026-10,1.02,1.02,7.14,7.14,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,30
+Eastern,Andaman & Nicobar Islands,अण्डमान एवं सनकोबार/  Andaman & Nicobar Islands,,False,False,2026-10,3.41,3.11,16.31,19.9,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,33
+Eastern,Bihar,सबहार /  Bihar,,False,False,2026-10,26.82,27.52,219.83,205.6,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,34
+Eastern,Jharkhand,झारखण्ड /  Jharkhand*,*,True,False,2026-10,38.56,26.69,330.85,139.29,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,35
+Eastern,Odisha,ओसडशा/  Odisha,,False,False,2026-10,1205.87,1247.48,5322.27,5740.72,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,36
+Eastern,Sikkim,सिक्किम /  Sikkim *,*,True,False,2026-10,517.97,284.22,3423.99,2145.06,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,37
+Eastern,West Bengal,पसिम बंगाल /  West Bengal,,False,False,2026-10,437.85,471.6,2950.7,3075.42,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,38
+North Eastern,Arunachal Pradesh,अरुणाचल प्रदेश /  Arunachal Pradesh,,False,False,2026-10,931.8,430.12,6708.3,3371.67,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,41
+North Eastern,Assam,अिम /  Assam,,False,False,2026-10,193.32,278.83,1600.13,1390.11,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,42
+North Eastern,Manipur,मसणपुर /  Manipur*,*,True,False,2026-10,45.43,77.63,306.96,407.52,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,43
+North Eastern,Meghalaya,मेघालय /  Meghalaya,,False,False,2026-10,64.9,102.28,732.43,854.09,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,44
+North Eastern,Mizoram,समज़ोरम /  Mizoram *,*,True,False,2026-10,46.96,46.29,201.24,236.48,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,45
+North Eastern,Nagaland,नागालैंड /  Nagaland*,*,True,False,2026-10,36.15,46.73,260.67,264.69,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,46
+North Eastern,Tripura,सत्रपुरा /  Tripura,,False,False,2026-10,0.61,0.57,3.45,6.23,2026-04-01,2026-10-31,2025-04-01,2025-10-31,Monthly_Renewable_Energy_Generation_13028.xlsx,Table 3,47
